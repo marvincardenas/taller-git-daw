@@ -1,4 +1,4 @@
-# taller-git-daw
+# Taller Git DAW - VERSION COLABORATIVA
 
 ## Autor
 Marvin Khel Cárdenas Realista
