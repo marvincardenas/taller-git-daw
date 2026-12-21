@@ -1,5 +1,4 @@
-# Taller Git DAW - VERSION MAIN
+# Taller Git DAW - VERSION COLABORATIVA
 
-## Autor
-Marvin Khel Cárdenas Realista
+Proyecto de prácticas de Git para DAW.
 
